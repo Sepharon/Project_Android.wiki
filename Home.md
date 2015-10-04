@@ -1,8 +1,11 @@
 This application was made by Group 13 for the ITSMAP project.
 
-All members are international students with these student number IDs:
+All members are international students with these student number IDs:  
+
 201501754
+
 201501579
+
 201501349
 
 This application is part of another big project for the course ITIPRJ. It consists on the control of a Drone using an Android device. 
